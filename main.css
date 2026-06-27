@@ -48,8 +48,8 @@ body{
 }
 
 .logo-img{
-    height: 30%;
     width: 30%;
+    height: auto;
 }
 
 .second-div{
@@ -65,17 +65,78 @@ body{
     color: white;
     flex: 0.3;
     font-family:'Courier New', Courier, monospace;
-    font-size: 250%;
+    font-size: 180%;
     padding-left: 5rem;
     padding-right: 5rem;
+    justify-content: center;
+    align-content: center;
 }
 
 .mid-subdiv{
     flex: 0.4;
-    background-color: aqua;
+    background-color: rgb(238, 225, 225);
+    padding-left: 5rem;
+    padding-bottom: 5rem;
+}
+
+.mid-subdiv p{
+    font-family: "Montserrat", monospace;
+    font-size: 270%;
+    font-weight: 600;
+    font-style: italic;
+}
+
+form{
+    font-size: 190%;
+}
+
+label, input{
+    display: block;
+}
+
+label{
+    font-size: 70%;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    color: rgb(79, 83, 82);
+}
+
+input{
+    font: inherit;
+    margin-bottom: 25px;
+    margin-right: 50px;
+}
+
+form div{
+    float: left;
 }
 
 .bottom-subdiv{
-    flex: 0.3;
-    background-color: blueviolet;
+    display: flex;
+    flex-direction: column;
+    padding-top: 3rem;
+    padding-left: 5rem;
+}
+
+button{
+    background-color: rgb(38, 150, 150);
+    font-size: 200%;
+    padding: 20px 60px;
+    border-radius: 20px/ 15px;
+    border: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    max-width: 30%;
+}
+
+.bottom-subdiv p{
+    font-family: "Montserrat", sans-serif;
+    color: aliceblue;
+    font-weight: 500;
+    padding-left: 1rem;
+    font-size: 120%;
+}
+
+.bottom-subdiv a{
+    text-decoration: underline;
 }

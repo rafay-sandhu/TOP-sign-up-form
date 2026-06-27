@@ -118,6 +118,9 @@ input{
     font: inherit;
     margin-bottom: 25px;
     margin-right: 50px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    outline: none;
 }
 
 form div{
@@ -152,4 +155,13 @@ button{
 
 .bottom-subdiv a{
     text-decoration: underline;
+}
+
+.password:user-invalid{
+    border-color: red;
+}
+
+input:focus{
+    border-color: aquamarine;
+    box-shadow: 0 0 8px rgba(127, 255, 212, 0.6);
 }
